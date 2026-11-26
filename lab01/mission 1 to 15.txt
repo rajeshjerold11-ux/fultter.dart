@@ -1,0 +1,439 @@
+
+1.
+void main() {
+  print("NAME:RAJESH JEROLD A");
+  print("REG.NO:26PCA120");
+  print("MCA");
+}
+output:
+NAME:RAJESH JEROLD A
+REG.NO:26PCA120
+MCA
+
+2. 
+void main() {
+  var item1 = "Notebook";
+  var quantity1 = 10;
+
+  var item2 = "Pen";
+  var quantity2 = 15;
+
+  var item3 = "Bag";
+  var quantity3 = 5;
+
+  print("Item: $item1, Quantity: $quantity1");
+  print("Item: $item2, Quantity: $quantity2");
+  print("Item: $item3, Quantity: $quantity3");
+}
+output:
+Item: Notebook, Quantity: 10
+Item: Pen, Quantity: 15
+Item: Bag, Quantity: 5
+
+3.
+
+void main() {
+
+  // 1. String - Item name
+  String itemName = "Laptop";
+
+  // 2. int - Available quantity
+  int quantity = 5;
+
+  // 3. double - Item price
+  double price = 45000.50;
+
+  // 4. bool - Availability
+  bool isAvailable = true;
+
+  // Display item details
+  print("----- SHOP ITEM DETAILS -----");
+  print("Item Name: $itemName");
+  print("Quantity: $quantity");
+  print("Price: Rs.$price");
+  print("Available: $isAvailable");
+
+}
+output:
+----- SHOP ITEM DETAILS -----
+Item Name: Laptop
+Quantity: 5
+Price: Rs.45000.5
+Available: true
+
+4.
+void main() {
+  var score = 0; // Starting score
+
+  print("Starting score: $score");
+
+  score = 10;
+  score = 25;
+  score = 50;
+
+  print("Final score: $score");
+}
+output:
+Starting score: 0
+Final score: 50
+
+5.
+void main() {
+  const collegeName = "ABC College";
+  final studentName = "Rajesh";
+
+  print("===== STUDENT ID CARD =====");
+  print("College Name: $collegeName");
+  print("Student Name: $studentName");
+}
+output:
+===== STUDENT ID CARD =====
+College Name: ABC College
+Student Name: Rajesh
+
+6.
+void main() {
+  // num box
+  num number = 10;
+  print("Num value: $number");
+  print("Num type: ${number.runtimeType}");
+
+  number = 10.5;
+  print("Num value: $number");
+  print("Num type: ${number.runtimeType}");
+
+  // dynamic box
+  dynamic mystery = 100;
+  print("\nDynamic value: $mystery");
+  print("Dynamic type: ${mystery.runtimeType}");
+
+  mystery = "Hello Buddy";
+  print("Dynamic value: $mystery");
+  print("Dynamic type: ${mystery.runtimeType}");
+
+  mystery = true;
+  print("Dynamic value: $mystery");
+  print("Dynamic type: ${mystery.runtimeType}");
+}
+output:
+Num value: 10
+Num type: int
+Num value: 10.5
+Num type: double
+
+Dynamic value: 100
+Dynamic type: int
+Dynamic value: Hello Buddy
+Dynamic type: String
+Dynamic value: true
+Dynamic type: bool
+
+7.
+void main() {
+  String? nickname = null;
+  String? middleName = null;
+
+  print("Nickname: $nickname");
+  print("Middle Name: $middleName");
+
+  nickname = "Raj";
+  middleName = "Kumar";
+
+  print("\nAfter updating:");
+  print("Nickname: $nickname");
+  print("Middle Name: $middleName");
+
+  nickname = null;
+  middleName = null;
+
+  print("\nAfter setting back to null:");
+  print("Nickname: $nickname");
+  print("Middle Name: $middleName");
+}
+output:
+Nickname: null
+Middle Name: null
+
+After updating:
+Nickname: Raj
+Middle Name: Kumar
+
+After setting back to null:
+Nickname: null
+Middle Name: null
+
+8.
+void main() {
+  String? nickname = null;
+  int? bonusMarks = null;
+
+  print("=== Before assigning values ===");
+  print("Nickname: $nickname");
+  print("Bonus Marks: $bonusMarks");
+
+  nickname = "Raj";
+  bonusMarks = 10;
+
+  print("\n=== After assigning values ===");
+  print("Nickname: $nickname");
+  print("Bonus Marks: $bonusMarks");
+
+  nickname = null;
+  bonusMarks = null;
+
+  print("\n=== After resetting to null ===");
+  print("Nickname: $nickname");
+  print("Bonus Marks: $bonusMarks");
+}
+output:
+=== Before assigning values ===
+Nickname: null
+Bonus Marks: null
+
+=== After assigning values ===
+Nickname: Raj
+Bonus Marks: 10
+
+=== After resetting to null ===
+Nickname: null
+Bonus Marks: null
+
+9.
+void main() {
+  String? teamName = null;
+  String? city = null;
+
+  print("Team: ${teamName ?? 'Unknown Team'}");
+  print("City: ${city ?? 'Unknown City'}");
+
+  teamName = "Rocket";
+  city = "Chennai";
+
+  print("\nAfter assigning values:");
+
+  print("Team: ${teamName ?? 'Unknown Team'}");
+  print("City: ${city ?? 'Unknown City'}");
+}
+output:
+Team: Unknown Team
+City: Unknown City
+
+After assigning values:
+Team: Rocket
+City: Chennai
+
+10.
+void main() {
+  String name = "Rajesh";
+  String course = "MCA";
+  String college = "ABC College";
+
+  print("===== WELCOME CARD =====");
+  print("Hello, $name!");
+  print("Course: $course");
+  print("College: $college");
+  print("Your name has ${name.length} characters.");
+  print("Welcome ${name.toUpperCase()}!");
+}
+output:
+===== WELCOME CARD =====
+Hello, Rajesh!
+Course: MCA
+College: ABC College
+Your name has 6 characters.
+Welcome RAJESH!
+
+11.
+void main() {
+  int snacks = 17;
+  int friends = 5;
+  int price = 20;
+
+  // Six arithmetic operations
+  print("===== ARITHMETIC CALCULATOR =====");
+  print("Addition: ${snacks + friends}");
+  print("Subtraction: ${snacks - friends}");
+  print("Multiplication: ${snacks * friends}");
+  print("Division: ${snacks / friends}");
+  print("Integer Division: ${snacks ~/ friends}");
+  print("Remainder: ${snacks % friends}");
+
+  // Snack price calculation
+  int totalPrice = snacks * price;
+
+  // Sharing snacks
+  int eachFriendGets = snacks ~/ friends;
+  int leftoverSnacks = snacks % friends;
+
+  print("\n===== SNACK SHOP =====");
+  print("Total snacks: $snacks");
+  print("Price per snack: Rs.$price");
+  print("Total price: Rs.$totalPrice");
+
+  print("\n===== SHARING =====");
+  print("Friends: $friends");
+  print("Each friend gets: $eachFriendGets snacks");
+  print("Leftover snacks: $leftoverSnacks");
+}
+output:
+===== ARITHMETIC CALCULATOR =====
+Addition: 22
+Subtraction: 12
+Multiplication: 85
+Division: 3.4
+Integer Division: 3
+Remainder: 2
+
+===== SNACK SHOP =====
+Total snacks: 17
+Price per snack: Rs.20
+Total price: Rs.340
+
+===== SHARING =====
+Friends: 5
+Each friend gets: 3 snacks
+Leftover snacks: 2
+
+12.
+void main() {
+  String number1 = '20';
+  String number2 = '25';
+
+  int value1 = int.parse(number1);
+  int value2 = int.parse(number2);
+
+  int total = value1 + value2;
+
+  print("First number: $value1");
+  print("Second number: $value2");
+  print("Total: $total");
+}
+output:
+First number: 20
+Second number: 25
+Total: 45
+
+13.
+import 'dart:io';
+
+void main() {
+  print("Enter your name:");
+
+  String name = stdin.readLineSync() ?? 'Explorer';
+
+  print("Hello, $name! Welcome to Dart.");
+}
+OUTPUT:
+Enter your name:
+Rajesh
+Hello, Rajesh! Welcome to Dart.
+
+14.
+
+import 'dart:io';
+
+void main() {
+
+  print("===== FRIENDLY INTERVIEW BOT =====");
+
+  // Question 1
+  stdout.write("What is your name? ");
+  String? name = stdin.readLineSync();
+
+  // Question 2
+  stdout.write("Which city are you from? ");
+  String? city = stdin.readLineSync();
+
+  // Question 3
+  stdout.write("What is your favourite subject? ");
+  String? subject = stdin.readLineSync();
+
+  // Question 4
+  stdout.write("What is your hobby? ");
+  String? hobby = stdin.readLineSync();
+
+  // Null fallback
+  name = name ?? "Unknown";
+  city = city ?? "Unknown";
+  subject = subject ?? "Not specified";
+  hobby = hobby ?? "Not specified";
+
+  // Display summary
+  print("\n===== YOUR PROFILE =====");
+
+  print("Hello, $name!");
+  print("Your hometown is $city.");
+  print("Your favourite subject is $subject.");
+  print("Your hobby is $hobby.");
+
+  print("\nThank you for answering!");
+}
+output:
+===== FRIENDLY INTERVIEW BOT =====
+
+What is your name? Rajesh
+Which city are you from? Chennai
+What is your favourite subject? Computer Science
+What is your hobby? Coding
+
+===== YOUR PROFILE =====
+
+Hello, Rajesh!
+Your hometown is Chennai.
+Your favourite subject is Computer Science.
+Your hobby is Coding.
+
+Thank you for answering!
+  
+
+15.
+
+import 'dart:io';
+
+void main() {
+
+  // Constant course title
+  const course = "Master of Computer Applications";
+
+  // Get student details
+  stdout.write("Enter your name: ");
+  String name = stdin.readLineSync()!;
+
+  stdout.write("Enter register number: ");
+  String regNo = stdin.readLineSync()!;
+
+  stdout.write("Enter your age: ");
+  int age = int.parse(stdin.readLineSync()!);
+
+  stdout.write("Enter your nickname: ");
+  String? nickname = stdin.readLineSync();
+
+  // Handle missing nickname
+  String finalNickname = nickname ?? "No nickname";
+
+  // Display profile
+  print("\n----- STUDENT PROFILE -----");
+  print("Name: $name");
+  print("Register Number: $regNo");
+  print("Age: $age");
+  print("Age Next Year: ${age + 1}");
+  print("Nickname: $finalNickname");
+  print("Course: $course");
+}
+output:
+Enter your name: Rajesh
+Enter register number: 101
+Enter your age: 22
+Enter your nickname: Raja
+
+----- STUDENT PROFILE -----
+Name: Rajesh
+Register Number: 101
+Age: 22
+Age Next Year: 23
+Nickname: Raja
+Course: Master of Computer Applications
+
+
+
+
